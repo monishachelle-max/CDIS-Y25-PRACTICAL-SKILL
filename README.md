@@ -13,7 +13,7 @@ Repository containing lab code and practical exercises.
 
 ## Progress Overview
 
-* **Practical Programs:** Completed up to **Practical 8**
+* **Practical Programs:** Completed up to **Practical 9**
 * **Skill Programs:** Completed up to **Skill 12**
 
 ---
